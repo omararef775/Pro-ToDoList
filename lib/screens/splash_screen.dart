@@ -1,3 +1,4 @@
+// splash_screen.dart
 import 'package:flutter/material.dart';
 import 'dart:async';
 import 'package:firebase_auth/firebase_auth.dart';
